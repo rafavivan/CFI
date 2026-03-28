@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<title>RV CFI</title>
+
+<link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+
+<div class="titulo">
+<h2>CFI / CFII / MEI Instructor Handbook</h2>
+</div>
+
+<div class="layout">
+
+<!-- SIDEBAR -->
+
+<aside class="sidebar">
+
+<input type="text" id="global-search" placeholder="Search...">
+<div id="search-results"></div><br>
+
+<summary>Table of Contents</summary><br>
+
+<nav id="toc">
+
+<a href="#" data-page="aerodynamics.html" onclick="loadPage('aerodynamics.html'); return false;">Aerodynamics</a>
+<a href="#" data-page="asel_systems.html" onclick="loadPage('asel_systems.html'); return false;">ASEL - Aircraft Systems</a>
+<a href="#" data-page="flight-instruments.html" onclick="loadPage('flight-instruments.html'); return false;">Flight Instruments</a>
+<a href="#" data-page="weather.html" onclick="loadPage('weather.html'); return false;">Weather</a>
+<a href="#" data-page="airspace.html" onclick="loadPage('airspace.html'); return false;">Airspace</a>
+<a href="#" data-page="regulations.html" onclick="loadPage('regulations.html'); return false;">Regulations</a>
+<a href="#" data-page="operations.html" onclick="loadPage('operations.html'); return false;">Operations</a>
+<a href="#" data-page="maneuvers.html" onclick="loadPage('maneuvers.html'); return false;">Maneuvers</a>
+<a href="#" data-page="navigation.html" onclick="loadPage('navigation.html'); return false;">Navigation</a>
+<a href="#" data-page="instrument-flying.html" onclick="loadPage('instrument-flying.html'); return false;">Instrument Flying</a>
+<a href="#" data-page="cross-country.html" onclick="loadPage('cross-country.html'); return false;">Cross Country</a>
+<a href="#" data-page="cfii-notes.html" onclick="loadPage('cfii-notes.html'); return false;">CFII Notes</a>
+<a href="#" data-page="training-progression.html" onclick="loadPage('training-progression.html'); return false;">Training Progression</a>
+<a href="#" data-page="foi.html" onclick="loadPage('foi.html'); return false;">FOI</a>
+<a href="#" data-page="syllabus.html" onclick="loadPage('syllabus.html'); return false;">Syllabus</a>
+<a href="#" data-page="quizzes.html" onclick="loadPage('quizzes.html'); return false;">Quizzes</a>
+
+</nav>
+
+</aside>
+
+
+
+<!-- CONTENT -->
+
+<main class="content">
+
+<div class="breadcrumbs" id="breadcrumbs">Home</div>
+
+<div id="page-content"><div class="welcome-message">
+  <div class="welcome-box">
+    Click on the Contents Table to the left.
+  </div>
+</div></div>
+
+<div class="page-nav">
+
+<button onclick="previousPage()">⬅ Previous</button>
+<button onclick="nextPage()">Next ➡</button>
+
+</div>
+
+</main>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+
